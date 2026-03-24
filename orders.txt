@@ -1,0 +1,9 @@
+{"order_id":"order_682ae91534422","adresse":"17 rue Linn\u00e9","payment_method":"credit_card","items":[1],"total":0}
+{"order_id":"order_682ae95f2b724","adresse":"17 rue Linn\u00e9","payment_method":"credit_card","items":[1],"total":0}
+{"order_id":"order_6859203960d02","adresse":"Paris, \u00cele-de-France, France","payment_method":"credit_card","items":[3,4],"total":0}
+{"order_id":"order_685920b3cd50b","adresse":"17 avenue du docteur arnold netter","payment_method":"credit_card","items":[3],"total":0}
+{"order_id":"order_685923425bb70","adresse":"Paris","payment_method":"credit_card","items":[{"id":2,"name":"Produit 2","price":35}],"total":35,"date":"2025-06-23 09:49:54"}
+{"order_id":"order_685923ad70a32","adresse":"paris","payment_method":"credit_card","items":[{"id":3,"name":"Produit 3","price":20}],"total":20,"date":"2025-06-23 09:51:41"}
+{"order_id":"order_6859481e44b2b","adresse":"d","payment_method":"credit_card","items":[{"id":1,"name":"Produit 1","price":25}],"total":25,"date":"2025-06-23 12:27:10"}
+{"order_id":"order_68595400c355c","adresse":"j","payment_method":"paypal","items":[{"id":3,"name":"Produit 3","price":20}],"total":20,"date":"2025-06-23 13:17:52"}
+{"order_id":"order_6859761466e7a","adresse":"23 avenue du docteur arnold netter","payment_method":"credit_card","items":[{"id":4,"name":"Produit 4","price":15}],"total":15,"date":"2025-06-23 15:43:16"}
